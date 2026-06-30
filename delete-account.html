@@ -14,6 +14,10 @@
     ol { padding-left: 24px; margin-bottom: 16px; }
     li { margin-bottom: 8px; }
     a { color: #8B0000; }
+    .nav { margin-bottom: 24px; font-size: 0.9rem; }
+    .nav a { margin-right: 16px; }
+    .steps { background: #f5f0f0; border-radius: 8px; padding: 20px 24px; margin: 16px 0; }
+    .steps ol { margin-bottom: 0; }
     .email-box { background: #f0e8e8; border-radius: 8px; padding: 16px; margin: 16px 0; text-align: center; }
     .email-box a { font-size: 1.1rem; font-weight: 600; }
     .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #ddd; color: #888; font-size: 0.85rem; }
@@ -21,25 +25,50 @@
 </head>
 <body>
   <div class="container">
+    <nav class="nav" aria-label="Enlaces legales">
+      <a href="privacy-policy.html">Términos y Privacidad</a>
+      <a href="delete-account.html">Eliminar cuenta</a>
+    </nav>
+
     <h1>Eliminar tu cuenta de NOIRA</h1>
 
-    <p>Si deseas eliminar tu cuenta y los datos asociados que no estén sujetos a retención legal, solicítalo por correo electrónico como se indica a continuación.</p>
+    <p>Puedes eliminar tu cuenta <strong>desde la app, en la pantalla Perfil</strong>. No necesitas enviar un correo: al confirmar, NOIRA borra tus datos en la base de datos y elimina tu cuenta de acceso de forma inmediata.</p>
 
-    <h2>Solicitud por correo electrónico</h2>
-    <p>Envía un correo a la siguiente dirección indicando claramente que deseas <strong>eliminar tu cuenta NOIRA</strong>. Incluye el correo electrónico con el que inicias sesión (Google) para que podamos identificar tu cuenta.</p>
+    <h2>Desde Perfil en la app</h2>
+    <div class="steps">
+      <ol>
+        <li>Abre NOIRA e inicia sesión.</li>
+        <li>Entra a <strong>Perfil</strong> (ícono de usuario en la barra inferior).</li>
+        <li>Baja hasta el final de la pantalla.</li>
+        <li>Pulsa <strong>Eliminar cuenta</strong> (debajo de <em>Cerrar sesión</em>).</li>
+        <li>Confirma en el diálogo. La acción es <strong>irreversible</strong>.</li>
+      </ol>
+    </div>
+    <p>Al confirmar, la app:</p>
+    <ol>
+      <li><strong>Elimina tus datos en la base de datos de NOIRA</strong> (perfil, preferencias, historial de recomendaciones, conexión con Spotify si la tenías, verificación de edad, etc.).</li>
+      <li><strong>Elimina tu cuenta de autenticación</strong> (Firebase), incluyendo el acceso con Google, Apple u otro método con el que hayas iniciado sesión.</li>
+      <li><strong>Cierra la sesión</strong> en el dispositivo.</li>
+    </ol>
+    <p>El proceso es <strong>inmediato</strong>. Si solo quieres salir sin borrar tu cuenta, usa <strong>Cerrar sesión</strong> en el mismo apartado de Perfil.</p>
+
+    <h2>Si no puedes acceder a la app</h2>
+    <p>Si no puedes iniciar sesión o no tienes acceso al dispositivo, envía un correo indicando claramente que deseas <strong>eliminar tu cuenta NOIRA</strong>. Incluye el correo electrónico con el que te registraste.</p>
 
     <div class="email-box">
       <a href="mailto:equipo@noira.cl?subject=Solicitud%20de%20eliminación%20de%20cuenta%20NOIRA">equipo@noira.cl</a>
     </div>
+    <p>Procesaremos la solicitud en un plazo máximo de <strong>30 días</strong> y te enviaremos un correo de confirmación.</p>
 
     <h2>Datos que se eliminan</h2>
-    <p>Al eliminar tu cuenta, se borrarán de forma permanente:</p>
+    <p>Al eliminar tu cuenta desde Perfil, se borran de forma permanente de nuestra base de datos:</p>
     <ol>
       <li>Tu perfil de usuario (nombre, correo, foto de perfil).</li>
       <li>Tus preferencias de vinos y perfil de gustos.</li>
-      <li>Tu historial de navegación y búsquedas.</li>
+      <li>Tu historial de recomendaciones y búsquedas.</li>
       <li>Tu lista de favoritos (wishlist).</li>
       <li>Tus reseñas publicadas.</li>
+      <li>La vinculación con Spotify, si la tenías activa.</li>
     </ol>
 
     <h2>Datos que se conservan</h2>
@@ -49,11 +78,8 @@
       <li>Facturas y boletas emitidas.</li>
     </ol>
 
-    <h2>Plazo de eliminación</h2>
-    <p>La eliminación de tu cuenta se procesa dentro de un plazo máximo de <strong>30 días</strong> desde la solicitud. Recibirás un correo de confirmación cuando el proceso se haya completado.</p>
-
     <div class="footer">
-      <p>&copy; 2026 NOIRA. Todos los derechos reservados.</p>
+      <p>&copy; 2026 NOIRA · Noira SpA. Todos los derechos reservados.</p>
     </div>
   </div>
 </body>
